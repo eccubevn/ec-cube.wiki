@@ -1,5 +1,9 @@
 # EC-CUBE
 
+##  Zenhub
+*  setup : click on  button 'add zenhub to github' 
+*  click on menu Board to visual screen.
+
 ## Working Flow
 *  New issues 
 *  Icebox   == pending 
